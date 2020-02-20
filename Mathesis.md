@@ -1,4 +1,4 @@
-Abstract
+**Abstract**
 
 The problem with the current approaches to AI is that they don’t allow us to accurately make sense of large amounts of data, they rely on faulty assumptions about human psychology, and they incentivize mob mentality. These bad approaches to AI have given rise to our fragmented, divisive political situation. The assumptions about human psychology that are latent in AI directly affect people’s psychology and how they interact with the software environment. Neural nets and reinforcement learning approaches to AI reward the highest frequency occurrences, and predict future states based on these.
 
@@ -10,7 +10,7 @@ The harmonic intelligence model is composed of an information ecology (such as a
 
 
 
-AI versus Harmonic Intelligence
+**AI versus Harmonic Intelligence**
 
 Right now when you send out a tweet, it is basically given a score by how many people like it or retweet it. Instead, consider if you sent out a tweet and it was given a score based on how meaningful it is in relation to the overall ecology of other tweets, and that score corresponded to a financial reward.
 
