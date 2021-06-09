@@ -1,6 +1,14 @@
+PREFACE: This analysis is highly incomplete because of constraints on my time. Carried through with the proper depth and refinement, this analysis would give a lot of value and credibility to the Solana ecosystem. Showing that you are willing to fund creative intellectuals as well as developers would give you an edge and broaden your market reach. I am just like a developer, except I develop rigorous macro thesis. I am thinking outside the box about what will bring value to you. I bet I am the only project like this in the entire hackathon, so I will likely get ignored by you, but I will be proven right eventually, so i hope you choose to be an early adopter of this strategy!
+
+easier to read format: https://1drv.ms/w/s!AuUlrM4CcCuLgS5Fp6SAszXbl1I1?e=nQmMhL
+
+
 Do Digital Assets Have Intrinsic Value?
 Framing The Transition to Digital Assets In A Macro Historical Context
 Anthony VZ Morley
+
+
+
 
 Introduction
 
